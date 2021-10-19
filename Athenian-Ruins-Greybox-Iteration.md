@@ -1,0 +1,7 @@
+# Major Map Changes
+With consideration from the feedback provided by the playtesting session, major changes to the map include additional cover around the temple, and extra bridges plus clipping on pillars to encourage player movement and aggression. The extra walls of cover along the edges of the map will aid players into quickly jumping back into the action without fear of being spawnkilled. The bridges on the sides of the temple have been lifted and all climbable pillars now have a clip brush to prevent players from getting stuck on these pillars and bridges, making gameplay flow feel much more smoother than previously.
+![Athenian Ruins Map Changes from Google Drawings](https://docs.google.com/drawings/d/e/2PACX-1vT4vhdGvxfG4Kmf07KlpQRGMFOG2DcOvme7gwaiuuMJ61UZ6O7kcVYlQEW8v0FRahYCaVrEX6LhA9Wa/pub?w=960&h=494)
+
+# Architectural Map Additions
+Being inspired by Greek/Roman architecture, the temple and outer buildings include arched windows, doorways, pediments and friezes to better capture the Greco-Roman style. The columns surrounding/within the temple also feature their base and capital to further stand out as Greco-Roman architecture. Finally, a cracked rooftop sits atop the temple to convey the Greco-Roman theme and style.
+![Athenian Ruins Architecture from Google Drawings](https://docs.google.com/drawings/d/e/2PACX-1vSwU3-RERPC0axogtemZ7D2QiI_Rz0VhQeZjU4juAlwcuC9auPFFB7taRXoAMD5PwIExNfqfURRqrJA/pub?w=960&h=308)
