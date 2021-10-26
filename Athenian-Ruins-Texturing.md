@@ -1,0 +1,9 @@
+# Immersion and Theme
+I was initially inspired to create a Greek-style temple by Quake's Rome texture wads used in Tempus Fugit, which I used for the majority of the brick and border textures to give the map an ancient feel. The temple and surrounding buildings' arched entrances and windows, roofing borders, and embossing (carving) on the temple roof's gable seen on the first photo most prominently evoke the Greco-Roman theme. Furthermore, the arched windows and doorways have separate border textures to differentiate between them, following John Romero's second level design rule. On the second photo, the decorated columns and Poseidon artwork within the temple truly capture the ancient temple theme that gives players a unique environment to fight in.
+
+![Athenian Ruins Theming Textures, courtesy of Google Drawings](https://docs.google.com/drawings/d/e/2PACX-1vQaZ6U7uBHEH9Ycl51DAe8zlDKtEkjZAJ_TVfOuM3sw7jCfctwoQL2NDqrW6giq0P4MQijUgi0eitfw/pub?w=999&h=447)
+
+# Guidance and Orientation
+While designing the temple and its surrounding environment, I wanted to use the collapsed columns as ramps that create movement flow and opportunities for fast-paced combat. In the first photo, these columns and wooden ramps are used to guide the player toward the temple, the hotspot location for the best weapons. In the second photo, John Romero's rule of varying floor height with different textures are seen on the temple's steps to indicate accessible verticality for the player.
+
+![Athenian Ruins Guiding Textures, courtesy of Google Drawings](https://docs.google.com/drawings/d/e/2PACX-1vSxFFHune2d7zugoqmBoYp9Q45I8-Ox010ti6sbrmoYtn6M1gK5ewKwFzFmbNe9TY98zPfsTRQHjCSD/pub?w=957&h=422)
