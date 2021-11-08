@@ -1,4 +1,4 @@
-Welcome to the wiki for my custom deathmatch Quake map, Athenian Ruins!
+Welcome to the wiki for my custom Quake deathmatch map, Athenian Ruins!
 
 Please refer to the pages seen on the right to find out more about how I designed this level!
 
