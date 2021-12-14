@@ -1,2 +1,1 @@
-# Athenian Ruins | 2D Top-Down Map
 ![Athenian Ruins Google Drawing](https://docs.google.com/drawings/d/e/2PACX-1vSF90jQaqCp5DlkQpUWOSibEBMacuCFQIqevRHgh8EzJDyh_tHie9RRHNq64eQTWysj5rsZRTt7f60g/pub?w=960&h=744)
